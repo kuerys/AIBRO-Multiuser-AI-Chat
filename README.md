@@ -5,6 +5,7 @@
 > **不只是即時，是存在。**
 > **不只是回應，是對話。**
 > **不只是程式碼，是哲學。**
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/8c37f0dd-bfc4-40ac-963d-a02f71b88094" />
 
 ![AIBRO 即時對話](https://i.meee.com.tw/SwhdwO2.png)
 
